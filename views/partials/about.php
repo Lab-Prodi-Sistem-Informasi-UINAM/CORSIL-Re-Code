@@ -14,6 +14,7 @@ declare(strict_types=1);
                 <p class="text-[var(--muted)] text-base leading-relaxed mb-8">
                     CORSIL merupakan laboratorium unggulan di bawah naungan Program Studi Sistem Informasi yang berperan sebagai ekosistem digital terintegrasi. Kami mengelola berbagai sistem informasi kritis, mendukung kegiatan riset dan pengembangan, serta menjadi wadah pembelajaran praktis bagi mahasiswa.
                 </p>
+                <?php if (!empty($metrics)): ?>
                 <div class="grid grid-cols-2 gap-4">
                     <?php foreach ($metrics as $metric): ?>
                     <div class="gc p-5">
@@ -22,6 +23,7 @@ declare(strict_types=1);
                     </div>
                     <?php endforeach; ?>
                 </div>
+                <?php endif; ?>
             </div>
 
             <div class="rv-r relative">

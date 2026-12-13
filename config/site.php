@@ -10,6 +10,8 @@ return [
         'year' => date('Y'),
     ],
 
+    'metrics' => [],
+
     'webList' => [
         [
             'title' => 'Web Praktikum',
@@ -93,6 +95,7 @@ return [
         ['label' => 'Ekosistem', 'href' => '#weblist'],
         ['label' => 'Tim', 'href' => '#team'],
         ['label' => 'Fasilitas', 'href' => '#facilities'],
+        ['label' => 'Seleksi Asisten', 'href' => 'https://corsil.labsi.web.id/seleksi'],
         ['label' => 'FAQ', 'href' => '#faq'],
     ],
 
