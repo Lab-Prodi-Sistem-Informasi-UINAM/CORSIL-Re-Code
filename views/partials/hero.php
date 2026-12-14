@@ -26,6 +26,10 @@ declare(strict_types=1);
                         <a href="#about" class="inline-flex items-center gap-3 px-7 py-3.5 rounded border border-[var(--border)] text-[var(--fg)] font-display font-medium text-base hover:border-primary/30 hover:text-primary transition-colors duration-200 bg-white/50">
                             Tentang Kami
                         </a>
+                        <a href="https://corsil.labsi.web.id/seleksi" class="inline-flex items-center gap-3 px-7 py-3.5 rounded bg-accent text-white font-display font-medium text-base hover:bg-accent-dark transition-colors duration-200">
+                            Seleksi Asisten
+                            <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
                     </div>
                 </div>
 
@@ -35,6 +39,7 @@ declare(strict_types=1);
                         <p class="hero-panel-text">
                             Portal terintegrasi untuk mendukung pembelajaran praktikum, pengelolaan riset, dan publikasi ilmiah laboratorium.
                         </p>
+                       <?php if (!empty($metrics)): ?>
                         <div class="hero-panel-metrics">
                             <?php foreach ($metrics as $metric): ?>
                             <div class="hero-panel-metric">
@@ -43,6 +48,7 @@ declare(strict_types=1);
                             </div>
                             <?php endforeach; ?>
                         </div>
+                        <?php endif; ?>
                     </div>
                 </div>
             </div>
