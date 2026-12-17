@@ -13,9 +13,13 @@ declare(strict_types=1);
             </p>
         </div>
 
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 stg snap-scroll">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5 stg snap-scroll">
             <?php foreach ($webList as $web): ?>
+            <?php if (!empty($web['url'])): ?>
             <a href="<?= e($web['url']) ?>" target="_blank" rel="noopener noreferrer" class="wc group snap-card" aria-label="Buka <?= e($web['title']) ?>">
+            <?php else: ?>
+            <div class="wc group snap-card" aria-label="<?= e($web['title']) ?>">
+            <?php endif; ?>
                 <div class="h-44 overflow-hidden relative">
                     <img src="<?= e(asset($web['img'])) ?>" alt="<?= e($web['title']) ?>" class="wc-img w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-[var(--fg)]/40 via-transparent to-transparent"></div>
@@ -28,7 +32,11 @@ declare(strict_types=1);
                     </div>
                     <p class="text-[var(--muted)] text-sm leading-relaxed"><?= e($web['desc']) ?></p>
                 </div>
+            <?php if (!empty($web['url'])): ?>
             </a>
+            <?php else: ?>
+            </div>
+            <?php endif; ?>
             <?php endforeach; ?>
         </div>
     </div>

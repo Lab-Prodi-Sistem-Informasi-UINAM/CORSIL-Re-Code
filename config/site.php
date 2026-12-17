@@ -26,8 +26,21 @@ return [
             'url' => 'https://bersih.labsi.web.id',
             'tag' => 'Akademik',
             'img' => 'https://asset.labsi.web.id/LabsiBersih.png',
-        ]
-
+        ],
+        [
+            'title' => 'Web Penelitian/Skripsi',
+            'desc' => 'Sistem informasi untuk mendukung kegiatan penelitian dan penyusunan skripsi.',
+            'url' => '?page=penelitian',
+            'tag' => 'Riset',
+            'img' => 'https://asset.labsi.web.id/LabsiBersih.png',
+        ],
+        [
+            'title' => 'LabSI as Hosting',
+            'desc' => 'Layanan hosting untuk mendukung kebutuhan website dan sistem informasi laboratorium.',
+            'url' => '?page=hosting',
+            'tag' => 'Hosting',
+            'img' => 'https://asset.labsi.web.id/LabSI.png',
+        ],
     ],
 
     'teamStructure' => [

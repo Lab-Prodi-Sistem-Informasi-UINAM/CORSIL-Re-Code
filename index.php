@@ -5,4 +5,12 @@ require_once __DIR__ . '/src/helpers.php';
 
 $pageData = require __DIR__ . '/config/site.php';
 
-render('layout', $pageData);
+$page = $_GET['page'] ?? 'home';
+
+if ($page === 'penelitian') {
+    render('pages/penelitian', $pageData);
+} elseif ($page === 'hosting') {
+    render('pages/hosting', $pageData);
+} else {
+    render('layout', $pageData);
+}
