@@ -6,7 +6,7 @@ declare(strict_types=1);
 <html lang="id">
 <head>
     <?php partial('head', ['siteConfig' => $siteConfig]); ?>
-    <title>LabSI as Hosting - CORSIL</title>
+    <title>LabSI for Hosting - CORSIL</title>
 </head>
 <body>
 
@@ -22,7 +22,7 @@ declare(strict_types=1);
         </span>
 
         <h1 class="font-display text-3xl md:text-5xl font-semibold text-primary mt-4">
-            LabSI as Hosting
+            LabSI for Hosting
         </h1>
 
         <p class="text-gray-600 max-w-xl mt-5 leading-relaxed">

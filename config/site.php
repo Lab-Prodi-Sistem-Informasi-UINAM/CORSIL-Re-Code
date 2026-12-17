@@ -35,7 +35,7 @@ return [
             'img' => 'https://asset.labsi.web.id/LabsiBersih.png',
         ],
         [
-            'title' => 'LabSI as Hosting',
+            'title' => 'LabSI for Hosting',
             'desc' => 'Layanan hosting untuk mendukung kebutuhan website dan sistem informasi laboratorium.',
             'url' => '?page=hosting',
             'tag' => 'Hosting',
